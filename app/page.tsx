@@ -92,7 +92,7 @@ export default function Home() {
               href="/events/20261130-bsaq2026"
               className="text-blue-800 underline font-medium"
             >
-              Provisional program (in Japanese)
+              Program (in Japanese)
             </Link>
             .
           </p>
