@@ -173,7 +173,7 @@ export default function Bsaq2026CallPage() {
                     Sleeve
                   </td>
                   <td>
-                    Mario Larangeira（Institute of Science Tokyo / IOG）
+                    Mario Larangeira（Institute of Science Tokyo）
                   </td>
                 </tr>
                 <tr>
