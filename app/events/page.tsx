@@ -43,14 +43,14 @@ export default function EventsPage() {
   }> = [
     {
       id: "bsaq2026",
-      title: "BSAQ2026 — Provisional program (in Japanese)",
+      title: "BSAQ2026 — Program (in Japanese)",
       date: "2026 Nov. 30",
       time: "In person · Tokyo",
       type: "Workshop",
       description:
-        "Domestic workshop on securing blockchain systems in the quantum-computing era, co-organized by the University of Tokyo IIS and BGIN. A provisional program is posted. In person only. No pre-registration. The program is in Japanese.",
+        "Domestic workshop on securing blockchain systems in the quantum-computing era, co-organized by the University of Tokyo IIS and BGIN. The program is posted. In person only. No pre-registration. The program is in Japanese.",
       link: "/events/20261130-bsaq2026",
-      detailsLabel: "Provisional program (in Japanese)",
+      detailsLabel: "Program (in Japanese)",
       omitRegister: true,
       color: eventTypeColors["Workshop"],
       venue: "University of Tokyo, Komaba Research Campus",
