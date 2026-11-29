@@ -29,14 +29,14 @@ export default function Bsaq2026CallPage() {
             Age of Quantum Computers: BSAQ2026）
           </p>
           <p className="text-gray-700 text-center mb-8">
-            暫定プログラムを掲載しています。論文募集は締め切りました。
+            プログラムを掲載しています。論文募集は締め切りました。
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <a
               href="#program"
               className="inline-flex px-6 py-3 rounded-lg bg-blue-700 text-white font-semibold hover:bg-blue-800"
             >
-              暫定プログラム
+              プログラム
             </a>
             <Link
               href={HUB_HREF}
@@ -85,10 +85,10 @@ export default function Bsaq2026CallPage() {
             id="program"
             className="font-FamiljenGrotesk text-xl leading-snug font-semibold text-black mb-4 scroll-mt-24"
           >
-            プログラム（暫定）
+            プログラム
           </h2>
           <p className="mb-4">
-            時刻は暫定です。聴講のみの参加も歓迎します。参加費は無料で、事前登録は不要です。当日、受付へお越しください。
+            聴講のみの参加も歓迎します。参加費は無料で、事前登録は不要です。当日、受付へお越しください。
           </p>
           <div className="overflow-x-auto mb-10">
             <table className="bsaq-dates w-full text-left text-base text-gray-800">
