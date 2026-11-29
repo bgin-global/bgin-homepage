@@ -103,12 +103,12 @@ export default function Bsaq2026CallPage() {
                 <tr>
                   <td className="whitespace-nowrap">10:00–10:15</td>
                   <td>開会</td>
-                  <td>松浦 幹太</td>
+                  <td>松浦 幹太（東京大学）</td>
                 </tr>
                 <tr>
                   <td className="whitespace-nowrap">10:15–10:55</td>
                   <td>ブロックチェーンのPQC対応に関する過去のBGIN等での議論</td>
-                  <td>松尾 真一郎</td>
+                  <td>松尾 真一郎（ジョージタウン大学/バージニア工科大学）</td>
                 </tr>
                 <tr>
                   <td className="whitespace-nowrap">11:00–11:25</td>
@@ -190,13 +190,13 @@ export default function Bsaq2026CallPage() {
                     <br />
                     ほか
                     <br />
-                    司会: 松尾 真一郎
+                    司会: 松尾 真一郎（ジョージタウン大学/バージニア工科大学）
                   </td>
                 </tr>
                 <tr>
                   <td className="whitespace-nowrap">16:05–16:25</td>
                   <td>クロージング</td>
-                  <td>松浦 幹太</td>
+                  <td>松浦 幹太（東京大学）</td>
                 </tr>
               </tbody>
             </table>
@@ -438,8 +438,7 @@ export default function Bsaq2026CallPage() {
             </li>
             <li>
               ●実行副委員長／共同プログラム委員長　松尾
-              真一郎（Blockchain Governance Initiative
-              Network（BGIN）／Georgetown University）
+              真一郎（ジョージタウン大学/バージニア工科大学）
             </li>
           </ul>
 
