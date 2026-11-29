@@ -90,7 +90,7 @@ export default function Bsaq2026CallPage() {
           <p className="mb-4">
             時刻は暫定です。聴講のみの参加も歓迎します。参加費は無料で、事前登録は不要です。当日、受付へお越しください。
           </p>
-          <div className="overflow-x-auto mb-4">
+          <div className="overflow-x-auto mb-10">
             <table className="bsaq-dates w-full text-left text-base text-gray-800">
               <thead>
                 <tr>
@@ -147,17 +147,37 @@ export default function Bsaq2026CallPage() {
                   <td>竹井 悠人（メルカリ）</td>
                 </tr>
                 <tr>
-                  <td className="whitespace-nowrap">13:55–14:50</td>
-                  <td>提案: 技術・評価対象</td>
-                  <td>近日発表</td>
+                  <td className="whitespace-nowrap">13:55–14:15</td>
+                  <td>
+                    提案セッション
+                    <br />
+                    Ethereumコンセンサス層におけるバリデータ移行の実装と相互運用
+                  </td>
+                  <td>津田 匠貴（Nyx Foundation）</td>
                 </tr>
                 <tr>
-                  <td className="whitespace-nowrap">15:00–15:40</td>
-                  <td>提案: 評価方法・テストベッド</td>
-                  <td>近日発表</td>
+                  <td className="whitespace-nowrap">14:15–14:35</td>
+                  <td>
+                    提案セッション
+                    <br />
+                    Analysis of Long-term Security Requirements for Blockchain
+                    Digital Signatures
+                  </td>
+                  <td>Kigen Fukuda（Virginia Tech）</td>
                 </tr>
                 <tr>
-                  <td className="whitespace-nowrap">15:50–16:50</td>
+                  <td className="whitespace-nowrap">14:35–14:55</td>
+                  <td>
+                    提案セッション
+                    <br />
+                    Sleeve
+                  </td>
+                  <td>
+                    Mario Larangeira（Institute of Science Tokyo / IOG）
+                  </td>
+                </tr>
+                <tr>
+                  <td className="whitespace-nowrap">15:05–16:05</td>
                   <td>パネル（評価基準・評価方法）</td>
                   <td>
                     松本 泰（NPO JNSA）
@@ -174,16 +194,13 @@ export default function Bsaq2026CallPage() {
                   </td>
                 </tr>
                 <tr>
-                  <td className="whitespace-nowrap">16:50–17:10</td>
+                  <td className="whitespace-nowrap">16:05–16:25</td>
                   <td>クロージング</td>
                   <td>松浦 幹太</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="mb-10">
-            2つの提案セッションの講演者は、近日中に発表します。
-          </p>
 
           <h2 className="font-FamiljenGrotesk text-xl leading-snug font-semibold text-black mb-4">
             概要
