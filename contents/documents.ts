@@ -1303,7 +1303,7 @@ export const documents: Document[] = [
   },
   {
     id: "B15_mr_03",
-    title: "Block 15 MR (draft): IKP: PQC Migration",
+    title: "Block 15 MR: IKP: PQC Migration",
     path: "meeting-reports/block15/Block15_Day1_PQC_Migration_1.pdf",
     where: "Block 15",
     when: "2026/10",
@@ -1311,12 +1311,12 @@ export const documents: Document[] = [
     language: "EN",
     what: "meeting_report",
     summary:
-      "Session 1-4. Draft for working-group review, prepared under the Chatham House Rule. Agreements are candidates until the working group confirms them.",
+      "Session 1-4. Final, prepared under the Chatham House Rule. Agreements are candidates until the working group confirms them.",
     relatedProjectSlugs: ["pqc-migration"],
   },
   {
     id: "B15_mr_04",
-    title: "Block 15 MR (draft): IKP: PQC Migration (2)",
+    title: "Block 15 MR: IKP: PQC Migration (2)",
     path: "meeting-reports/block15/Block15_Day1_PQC_Migration_2.pdf",
     where: "Block 15",
     when: "2026/10",
@@ -1324,7 +1324,7 @@ export const documents: Document[] = [
     language: "EN",
     what: "meeting_report",
     summary:
-      "Session 1-7. Draft for working-group review, prepared under the Chatham House Rule. Agreements are candidates until the working group confirms them.",
+      "Session 1-7. Final, prepared under the Chatham House Rule. Agreements are candidates until the working group confirms them.",
     relatedProjectSlugs: ["pqc-migration"],
   },
   {
@@ -1419,7 +1419,7 @@ export const documents: Document[] = [
   },
   {
     id: "B15_mr_12",
-    title: "Block 15 MR (draft): IKP: Privacy Enhanced Authentication, ZKP and Proof of Personhood",
+    title: "Block 15 MR: IKP: Privacy Enhanced Authentication, ZKP and Proof of Personhood",
     path: "meeting-reports/block15/Block15_Day2_Privacy_PoP.pdf",
     where: "Block 15",
     when: "2026/10",
@@ -1427,7 +1427,7 @@ export const documents: Document[] = [
     language: "EN",
     what: "meeting_report",
     summary:
-      "Session 2-6. Draft for working-group review, prepared under the Chatham House Rule. Agreements are candidates until the working group confirms them.",
+      "Session 2-6. Final, prepared under the Chatham House Rule. Agreements are candidates until the working group confirms them.",
     relatedProjectSlugs: ["privacy-enhanced-auth"],
   },
   {
