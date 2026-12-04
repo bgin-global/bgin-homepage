@@ -113,7 +113,7 @@ export const projectHubs: ProjectHub[] = [
     overview:
       "BGIN coordinates multi-stakeholder dialogue on how DLT stacks, wallets, and operators migrate to post-quantum cryptography without inventing new algorithms. Work focuses on crypto-agility patterns, staged rollout, deployment gaps, and neutral measurement. Since September 2026 the workstream also carries BGIN’s coordination role for the Japan-hosted PQC Migration Prize (2026–2028): forming the evaluation committee, drafting the evaluation metrics and rubric, specifying a neutral crypto-agility testbed, and running a six-workshop series (Sep 2026 → Feb 2027) that feeds the host’s call text. BGIN does not select algorithms and does not run the competition.",
     statusText:
-      "The GDC26 Geneva breakout (3 Sep 2026) produced a Chatham House meeting report and session slides. The public coordination repository for the PQC Migration Prize opened in September 2026: governance, core outcomes (O1–O6), a 22-metric evaluation register, testbed scheme and harness specifications, and the workshop roadmap are all published as draft v0 for open review. The evaluation committee is forming — nominations are open, and the competition’s public discussion has its own category on the BGIN Discourse. Block 15 (15–16 Oct 2026, Washington, D.C.) was the second workshop anchor; the keynote report and the two PQC Migration session reports are posted below as drafts for working-group review. The SSR-co-located workshop on 13 Dec 2026 targets the call-text input package and a working definition of a “PQC-ready chain”. Earlier Block 12–14 reports remain on this hub.",
+      "The GDC26 Geneva breakout (3 Sep 2026) produced a Chatham House meeting report and session slides. The public coordination repository for the PQC Migration Prize opened in September 2026: governance, core outcomes (O1–O6), a 22-metric evaluation register, testbed scheme and harness specifications, and the workshop roadmap are all published as draft v0 for open review. The evaluation committee is forming — nominations are open, and the competition’s public discussion has its own category on the BGIN Discourse. Block 15 (15–16 Oct 2026, Washington, D.C.) was the second workshop anchor; the two PQC Migration session reports are posted below as final, and the keynote report as a draft for working-group review. The SSR-co-located workshop on 13 Dec 2026 targets the call-text input package and a working definition of a “PQC-ready chain”. Earlier Block 12–14 reports remain on this hub.",
     deliverables: [
       "Practical guidance on PQC migration for blockchain stacks",
       "Crypto-agility architecture patterns (hybrid / algorithm agility)",
@@ -149,13 +149,13 @@ export const projectHubs: ProjectHub[] = [
       },
       {
         type: "Meeting report",
-        title: "Block 15 MR (draft): IKP: PQC Migration",
+        title: "Block 15 MR: IKP: PQC Migration",
         when: "2026/10",
         href: documentHref("meeting-reports/block15/Block15_Day1_PQC_Migration_1.pdf"),
       },
       {
         type: "Meeting report",
-        title: "Block 15 MR (draft): IKP: PQC Migration (2)",
+        title: "Block 15 MR: IKP: PQC Migration (2)",
         when: "2026/10",
         href: documentHref("meeting-reports/block15/Block15_Day1_PQC_Migration_2.pdf"),
       },
@@ -419,7 +419,7 @@ export const projectHubs: ProjectHub[] = [
     overview:
       "Develops authentication patterns that preserve privacy while meeting practical identity and access needs in blockchain ecosystems.",
     statusText:
-      "Block 14 produced two meeting reports (Privacy Enhanced Authentication and Key Management; Proof of Personhood). An IKP research pathway on zero-knowledge proofs for biometric authentication opened in July 2026, and the privacy / proof-of-personhood taxonomy has been taken through open, topic-focused IKP meetings since. At Block 15 the dedicated session on 16 October (2-6) covered privacy-enhanced authentication, the proof-of-personhood taxonomy, verifiable trust agents and zero-knowledge proofs, with World as a main discussant. Block 15 (15–16 Oct 2026, Washington, D.C.) took this work up in session; the session report is posted below as a draft for working-group review.",
+      "Block 14 produced two meeting reports (Privacy Enhanced Authentication and Key Management; Proof of Personhood). An IKP research pathway on zero-knowledge proofs for biometric authentication opened in July 2026, and the privacy / proof-of-personhood taxonomy has been taken through open, topic-focused IKP meetings since. At Block 15 the dedicated session on 16 October (2-6) covered privacy-enhanced authentication, the proof-of-personhood taxonomy, verifiable trust agents and zero-knowledge proofs, with World as a main discussant. Block 15 (15–16 Oct 2026, Washington, D.C.) took this work up in session; the session report is posted below.",
     deliverables: [
       "Authentication patterns with privacy guarantees",
       "Privacy / proof-of-personhood taxonomy: what each proof attests, where the biometric lives, revocation, linkability scope, agent authority",
@@ -436,12 +436,12 @@ export const projectHubs: ProjectHub[] = [
     },
     workingFolder:
       "https://drive.google.com/drive/folders/1A2aRasX47J7BNEQG_j1rlujUlSuz8KhI?usp=sharing",
-    latestDocumentTitle: "Block 15 session report (draft for working-group review)",
+    latestDocumentTitle: "Block 15 session report",
     nextMilestone: "Block 15 report review — comments on Discourse",
     documents: [
       {
         type: "Meeting report",
-        title: "Block 15 MR (draft): IKP: Privacy Enhanced Authentication, ZKP and Proof of Personhood",
+        title: "Block 15 MR: IKP: Privacy Enhanced Authentication, ZKP and Proof of Personhood",
         when: "2026/10",
         href: documentHref("meeting-reports/block15/Block15_Day2_Privacy_PoP.pdf"),
       },

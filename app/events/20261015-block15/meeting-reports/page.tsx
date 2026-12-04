@@ -61,7 +61,9 @@ export default function Block15MeetingReports() {
             Status: {BLOCK15_REPORT_STATUS}
           </p>
           <p>
-            These reports are session records, not transcripts. They are
+            Reports marked Final have been confirmed by their session chair;
+            the others remain drafts until their working-group chairs confirm
+            them. These reports are session records, not transcripts. They are
             prepared under the Chatham House Rule, so remarks are not linked
             to speakers or their affiliations. Agreements listed in a report
             are candidates until the working group confirms them, and reported
@@ -106,6 +108,15 @@ export default function Block15MeetingReports() {
                             <h3 className="text-lg font-semibold text-gray-900">
                               {report.title}
                             </h3>
+                            <span
+                              className={
+                                report.final
+                                  ? "rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-semibold text-green-800"
+                                  : "rounded-full bg-gray-100 px-2.5 py-0.5 text-xs font-medium text-gray-700"
+                              }
+                            >
+                              {report.final ? "Final" : "Draft"}
+                            </span>
                           </div>
                           <p className="text-sm text-gray-600">
                             {report.when} · {report.room}

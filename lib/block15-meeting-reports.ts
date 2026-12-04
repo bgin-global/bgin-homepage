@@ -2,7 +2,8 @@
  * Block 15 session reports (15–16 October 2026, Washington, D.C.).
  * PDFs live under public/documents/meeting-reports/block15/.
  * Status and wording follow the reports themselves: drafts for
- * working-group review, prepared under the Chatham House Rule.
+ * working-group review unless the session chair has marked the report
+ * final, prepared under the Chatham House Rule.
  */
 
 export type Block15ReportGroup =
@@ -20,6 +21,8 @@ export interface Block15Report {
   when: string;
   room: string;
   hubSlugs: string[];
+  /** The session chair has marked this report final. */
+  final?: boolean;
 }
 
 export const BLOCK15_REPORTS_PAGE = "/events/20261015-block15/meeting-reports";
@@ -66,6 +69,7 @@ export const block15Reports: Block15Report[] = [
     when: "15 Oct 2026 · 09:50–11:20",
     room: "Room A",
     hubSlugs: ["pqc-migration"],
+    final: true,
   },
   {
     file: "Block15_Day1_PQC_Migration_2.pdf",
@@ -75,6 +79,7 @@ export const block15Reports: Block15Report[] = [
     when: "15 Oct 2026 · 11:30–13:00",
     room: "Room A",
     hubSlugs: ["pqc-migration"],
+    final: true,
   },
   {
     file: "Block15_Day2_Privacy_PoP.pdf",
@@ -84,6 +89,7 @@ export const block15Reports: Block15Report[] = [
     when: "16 Oct 2026 · 11:30–13:00",
     room: "Room B",
     hubSlugs: ["privacy-enhanced-auth"],
+    final: true,
   },
   {
     file: "Block15_Day1_Supply_Chain.pdf",
